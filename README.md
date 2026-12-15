@@ -14,8 +14,6 @@ No upstream source is copied here. Each one is downloaded at the revision pinned
 | `obsidian` | [HyDE-Project/obsidian](https://github.com/HyDE-Project/obsidian) | `obsidian.enable`, `.vault` | wallbash template + theme manifest |
 | `telegram` | [HyDE-Project/telegram](https://github.com/HyDE-Project/telegram) | `telegram.enable` | wallbash template + generator script |
 | `terminal-emulators` | [HyDE-Project/terminal-emulators](https://github.com/HyDE-Project/terminal-emulators) | `terminal-emulators.enable`, `.terminals` | templates for the terminals you list (alacritty, foot, ghostty, kitty, warp-terminal, wezterm) |
-| `wallbash-gtk` | [HyDE-Project/wallbash-gtk](https://github.com/HyDE-Project/wallbash-gtk) | `wallbash-gtk.enable` | GTK theme (replaces bundled copy) |
-| `wallbash-icons` | [HyDE-Project/wallbash-icons](https://github.com/HyDE-Project/wallbash-icons) | `wallbash-icons.enable` | icon set (replaces bundled copy) |
 | `wallbash-spotify` | [HyDE-Project/wallbash-spotify](https://github.com/HyDE-Project/wallbash-spotify) | `wallbash-spotify.enable` | Spicetify Sleek theme |
 | `zed` | [HyDE-Project/zed](https://github.com/HyDE-Project/zed) | `zed.enable` | wallbash template |
 

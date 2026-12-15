@@ -47,7 +47,7 @@ let
               "wezterm"
             ]
           );
-          default = [ ];
+          default = [ "kitty" ];
           example = [
             "kitty"
             "foot"
