@@ -1,7 +1,7 @@
 # hydenix-wallbash
 
 All the HyDE [wallbash](https://github.com/HyDE-Project) theme extensions for
-[hydenix](https://github.com/ClementBobin/hydenix) in one repo. It replaces the seven
+[hydenix](https://github.com/Hydenix/shell) in one repo. It replaces the seven
 separate repos `hydenix-code-wallbash`, `-obsidian`, `-telegram`, `-terminal-emulators`,
 `-wallbash-gtk`, `-wallbash-icons`, `-wallbash-spotify` and `-zed`.
 
