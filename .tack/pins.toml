@@ -56,3 +56,9 @@ flake = false
 [inputs.src-zed]
 url = "github:HyDE-Project/zed"
 flake = false
+
+# Upstream source for terminal-emulators: downloaded, never copied into this repo.
+# `tack update src-terminal-emulators` moves it to upstream's newest commit.
+[inputs.src-terminal-emulators]
+url = "github:HyDE-Project/terminal-emulators"
+flake = false

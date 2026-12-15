@@ -9,6 +9,7 @@ let
     "code-wallbash"
     "obsidian"
     "telegram"
+    "terminal-emulators"
     "wallbash-gtk"
     "wallbash-icons"
     "wallbash-spotify"

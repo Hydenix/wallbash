@@ -2,8 +2,8 @@
 
 All the HyDE [wallbash](https://github.com/HyDE-Project) theme extensions for
 [hydenix](https://github.com/ClementBobin/hydenix) in one repo. It replaces the seven
-separate repos `hydenix-code-wallbash`, `-obsidian`, `-telegram`, `-wallbash-gtk`,
-`-wallbash-icons`, `-wallbash-spotify` and `-zed`.
+separate repos `hydenix-code-wallbash`, `-obsidian`, `-telegram`, `-terminal-emulators`,
+`-wallbash-gtk`, `-wallbash-icons`, `-wallbash-spotify` and `-zed`.
 
 No upstream source is copied here. Each one is downloaded at the revision pinned in
 `.tack/pins.lock.json` (inputs `src-<name>`) and packaged by Nix. Upstream's own licenses apply.
@@ -13,6 +13,7 @@ No upstream source is copied here. Each one is downloaded at the revision pinned
 | `code-wallbash` | [HyDE-Project/code-wallbash](https://github.com/HyDE-Project/code-wallbash) | `code-wallbash.enable` | VS Code extension (prebuilt vsix) |
 | `obsidian` | [HyDE-Project/obsidian](https://github.com/HyDE-Project/obsidian) | `obsidian.enable`, `.vault` | wallbash template + theme manifest |
 | `telegram` | [HyDE-Project/telegram](https://github.com/HyDE-Project/telegram) | `telegram.enable` | wallbash template + generator script |
+| `terminal-emulators` | [HyDE-Project/terminal-emulators](https://github.com/HyDE-Project/terminal-emulators) | `terminal-emulators.enable`, `.terminals` | templates for the terminals you list (alacritty, foot, ghostty, kitty, warp-terminal, wezterm) |
 | `wallbash-gtk` | [HyDE-Project/wallbash-gtk](https://github.com/HyDE-Project/wallbash-gtk) | `wallbash-gtk.enable` | GTK theme (replaces bundled copy) |
 | `wallbash-icons` | [HyDE-Project/wallbash-icons](https://github.com/HyDE-Project/wallbash-icons) | `wallbash-icons.enable` | icon set (replaces bundled copy) |
 | `wallbash-spotify` | [HyDE-Project/wallbash-spotify](https://github.com/HyDE-Project/wallbash-spotify) | `wallbash-spotify.enable` | Spicetify Sleek theme |
@@ -34,6 +35,10 @@ imports = [ inputs.hydenix-wallbash.homeModules.default ];
 
 hydenix.extensions.zed.enable = true;
 hydenix.extensions.obsidian.enable = true;
+hydenix.extensions.terminal-emulators = {
+  enable = true;
+  terminals = [ "kitty" "foot" ]; # none by default
+};
 ```
 
 Packages: `packages.<system>.<name>` for each module, and `default` which joins them all.

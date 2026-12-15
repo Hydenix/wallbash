@@ -47,6 +47,14 @@
     "rev": "4c2f6c20a9fa2d51fae6e46dfff1a836f373bae2",
     "type": "github"
   },
+  "src-terminal-emulators": {
+    "lastModified": 1785364102,
+    "narHash": "sha256-gi2RZgl78N+Phrb2ASbsrN7KQSFoOMYQJASFB6eFa3k=",
+    "owner": "HyDE-Project",
+    "repo": "terminal-emulators",
+    "rev": "a67cebf3c051fb8f8ff81da2867bad0ffabd091e",
+    "type": "github"
+  },
   "src-wallbash-gtk": {
     "lastModified": 1779931978,
     "narHash": "sha256-XliSEMxr87IH1nYc+wXZWTlyA1br3RcfYLsnd17rDJ8=",
