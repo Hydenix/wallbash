@@ -1,0 +1,38 @@
+{
+  lib,
+  stdenvNoCC,
+  src,
+  bash,
+  zip,
+  imagemagick,
+  coreutils,
+  gnused,
+}:
+stdenvNoCC.mkDerivation {
+  pname = "hyde-telegram";
+  version = "0-unstable-${lib.substring 0 8 (src.lastModifiedDate or "00000000")}";
+
+  inherit src;
+
+  dontConfigure = true;
+  dontBuild = true;
+
+  buildInputs = [ bash ];
+
+  installPhase = ''
+    runHook preInstall
+    install -Dm644 telegram.dcol $out/share/hyde/wallbash/telegram.dcol
+    install -Dm755 wallbash.telegram.sh $out/bin/wallbash.telegram.sh
+    patchShebangs $out/bin
+    # The script reads its own text ($0), so prepend to PATH instead of wrapping it.
+    sed -i '1a export PATH="${lib.makeBinPath [ zip imagemagick coreutils gnused ]}:$PATH"' $out/bin/wallbash.telegram.sh
+    runHook postInstall
+  '';
+
+  meta = {
+    description = "Wallbash theme generator for Telegram Desktop";
+    homepage = "https://github.com/HyDE-Project/telegram";
+    license = lib.licenses.gpl3Only;
+    platforms = lib.platforms.all;
+  };
+}

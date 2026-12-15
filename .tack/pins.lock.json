@@ -1,0 +1,82 @@
+{
+  "flake-parts": {
+    "lastModified": 1796169493,
+    "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
+    "owner": "hercules-ci",
+    "repo": "flake-parts",
+    "rev": "63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc",
+    "type": "github"
+  },
+  "import-tree": {
+    "lastModified": 1788467110,
+    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
+    "owner": "denful",
+    "repo": "import-tree",
+    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
+    "type": "github"
+  },
+  "nixpkgs": {
+    "lastModified": 1788316716,
+    "narHash": "sha256-bc7rSpXIdn9QWGNqfWcPZWOhEVF8NoeAZkWq0XWnf/k=",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2",
+    "type": "github"
+  },
+  "src-code-wallbash": {
+    "lastModified": 1779842900,
+    "narHash": "sha256-hmwq5ex0Bv4i3rfFTj44gmAckC4fz//BtDQzmj7vGTM=",
+    "owner": "HyDE-Project",
+    "repo": "code-wallbash",
+    "rev": "152977b6a9623f3c647c29af3a75e622cfb5c1c2",
+    "type": "github"
+  },
+  "src-obsidian": {
+    "lastModified": 1745895996,
+    "narHash": "sha256-y3OdO+jTehW87doiieW6w6FmRc+L017Zoy86Cx6tHmg=",
+    "owner": "HyDE-Project",
+    "repo": "obsidian",
+    "rev": "a607fca21ccede89f6722b626b9109f6c53728dc",
+    "type": "github"
+  },
+  "src-telegram": {
+    "lastModified": 1745681713,
+    "narHash": "sha256-pHelFfLruvCSf0xMsPdZw0EVDmmwIFf0jsNU5Rg8Qi4=",
+    "owner": "HyDE-Project",
+    "repo": "telegram",
+    "rev": "4c2f6c20a9fa2d51fae6e46dfff1a836f373bae2",
+    "type": "github"
+  },
+  "src-wallbash-gtk": {
+    "lastModified": 1779931978,
+    "narHash": "sha256-XliSEMxr87IH1nYc+wXZWTlyA1br3RcfYLsnd17rDJ8=",
+    "owner": "HyDE-Project",
+    "repo": "wallbash-gtk",
+    "rev": "5460515b52cb80a504df54474ba04a73995289e3",
+    "type": "github"
+  },
+  "src-wallbash-icons": {
+    "lastModified": 1788623389,
+    "narHash": "sha256-+kQHCYqPeipr9of3qZqknub1h3K2CWwpWBAgYLLelkg=",
+    "owner": "HyDE-Project",
+    "repo": "wallbash-icons",
+    "rev": "4e97b54870edc74e2d5855d4c5be2a85fdfc2af9",
+    "type": "github"
+  },
+  "src-wallbash-spotify": {
+    "lastModified": 1779927561,
+    "narHash": "sha256-WjJnTy1bU3BpJVGu5V1Q8zpVFZT3yIFAtoMgDZ/YS24=",
+    "owner": "HyDE-Project",
+    "repo": "wallbash-spotify",
+    "rev": "8e2f92d32e14ecc6fe8becf542a8165862e6f989",
+    "type": "github"
+  },
+  "src-zed": {
+    "lastModified": 1752334351,
+    "narHash": "sha256-M4tKb1ki5gPeYaRYN/FdOERPajMPuw0+6Y5Smx6PVsA=",
+    "owner": "HyDE-Project",
+    "repo": "zed",
+    "rev": "a14c33d506783d9d640e47926a6b56711e1587dd",
+    "type": "github"
+  }
+}
