@@ -9,8 +9,6 @@ No upstream source is copied here. Each one is downloaded at the revision pinned
 `.tack/pins.lock.json` (inputs `src-<name>`) and packaged by Nix. Upstream's own licenses apply.
 
 | Module | Upstream | Options (`hydenix.extensions.<name>`) | What it does |
-|---|---|---|---|
-| `code-wallbash` | [HyDE-Project/code-wallbash](https://github.com/HyDE-Project/code-wallbash) | `code-wallbash.enable` | VS Code extension (prebuilt vsix) |
 | `obsidian` | [HyDE-Project/obsidian](https://github.com/HyDE-Project/obsidian) | `obsidian.enable`, `.vault` | wallbash template + theme manifest |
 | `telegram` | [HyDE-Project/telegram](https://github.com/HyDE-Project/telegram) | `telegram.enable` | wallbash template + generator script |
 | `terminal-emulators` | [HyDE-Project/terminal-emulators](https://github.com/HyDE-Project/terminal-emulators) | `terminal-emulators.enable`, `.terminals` | templates for the terminals you list (alacritty, foot, ghostty, kitty, warp-terminal, wezterm) |
