@@ -15,12 +15,6 @@ follows = { nixpkgs-lib = "nixpkgs" }
 [inputs.import-tree]
 url = "github:denful/import-tree/eb1b52eaecc57f7c136d07ae8a93e724dfecac46"
 
-# Upstream source for code-wallbash: downloaded, never copied into this repo.
-# `tack update src-code-wallbash` moves it to upstream's newest commit.
-[inputs.src-code-wallbash]
-url = "github:HyDE-Project/code-wallbash"
-flake = false
-
 # Upstream source for obsidian: downloaded, never copied into this repo.
 # `tack update src-obsidian` moves it to upstream's newest commit.
 [inputs.src-obsidian]
@@ -33,27 +27,15 @@ flake = false
 url = "github:HyDE-Project/telegram"
 flake = false
 
-# Upstream source for wallbash-gtk: downloaded, never copied into this repo.
-# `tack update src-wallbash-gtk` moves it to upstream's newest commit.
-[inputs.src-wallbash-gtk]
-url = "github:HyDE-Project/wallbash-gtk"
-flake = false
-
-# Upstream source for wallbash-icons: downloaded, never copied into this repo.
-# `tack update src-wallbash-icons` moves it to upstream's newest commit.
-[inputs.src-wallbash-icons]
-url = "github:HyDE-Project/wallbash-icons"
-flake = false
-
 # spicetify-nix installs Spotify already patched by spicetify, themed by wallbash-spotify.
 # Pinned to an exact revision, so `tack update` leaves it in place.
 [inputs.spicetify-nix]
 url = "github:Gerg-L/spicetify-nix/3f1de6e16cf7dced099c9d011cd1f00e4ce5eb4a"
 follows = { nixpkgs = "nixpkgs" }
 
-# Upstream source for wallbash-spotify: downloaded, never copied into this repo.
-# `tack update src-wallbash-spotify` moves it to upstream's newest commit.
-[inputs.src-wallbash-spotify]
+# Upstream source for wallbash-spicetify: downloaded, never copied into this repo.
+# `tack update src-wallbash-spicetify` moves it to upstream's newest commit.
+[inputs.src-spicetify]
 url = "github:HyDE-Project/wallbash-spotify"
 flake = false
 

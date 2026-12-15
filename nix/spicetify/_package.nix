@@ -4,7 +4,7 @@
   src,
 }:
 stdenvNoCC.mkDerivation {
-  pname = "hyde-wallbash-spotify";
+  pname = "hyde-spicetify";
   version = "0-unstable-${lib.substring 0 8 (src.lastModifiedDate or "00000000")}";
 
   inherit src;
@@ -20,7 +20,7 @@ stdenvNoCC.mkDerivation {
   '';
 
   meta = {
-    description = "Spicetify Sleek theme used by the wallbash spotify template";
+    description = "Spicetify Sleek theme used by the wallbash spicetify template";
     homepage = "https://github.com/HyDE-Project/wallbash-spotify";
     platforms = lib.platforms.all;
   };

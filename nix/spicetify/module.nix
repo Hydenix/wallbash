@@ -8,19 +8,19 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.wallbash-spotify;
+      cfg = config.hydenix.extensions.spicetify;
       allowUnfree = pkgs.config.allowUnfree or false;
     in
     {
       # Brings in `programs.spicetify.*`; it stays inert until it is enabled below.
       imports = [ inputs.spicetify-nix.homeManagerModules.spicetify ];
 
-      options.hydenix.extensions.wallbash-spotify = {
+      options.hydenix.extensions.spicetify = {
         enable = lib.mkEnableOption "Spicetify Sleek theme for wallbash";
         package = lib.mkOption {
           type = lib.types.package;
-          default = self.packages.${pkgs.stdenv.hostPlatform.system}.wallbash-spotify;
-          defaultText = lib.literalExpression "hydenix-wallbash.packages.\${system}.wallbash-spotify";
+          default = self.packages.${pkgs.stdenv.hostPlatform.system}.spicetify;
+          defaultText = lib.literalExpression "wallbash.packages.\${system}.spicetify";
           description = "The package to install the Sleek theme from.";
         };
         installApps = lib.mkOption {
@@ -60,6 +60,6 @@ let
 in
 {
   flake = {
-    modules.homeManager.wallbash-spotify = module;
+    modules.homeManager.spicetify = module;
   };
 }

@@ -62,5 +62,5 @@ in
 {
   flake = {
     modules.homeManager.obsidian = module;
-      };
+  };
 }

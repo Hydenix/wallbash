@@ -6,13 +6,10 @@
 }:
 let
   names = [
-    "code-wallbash"
     "obsidian"
     "telegram"
     "terminal-emulators"
-    "wallbash-gtk"
-    "wallbash-icons"
-    "wallbash-spotify"
+    "spicetify"
     "zed"
   ];
 in
@@ -25,9 +22,9 @@ in
     // lib.genAttrs names (n: self.modules.homeManager.${n});
 
     # Namespaced on purpose: a bare `obsidian`, `telegram` or `zed` would shadow the
-    # real nixpkgs apps. Use it as `package = pkgs.hydenix-wallbash.<name>`.
+    # real nixpkgs apps. Use it as `package = pkgs.wallbash.<name>`.
     overlays.default = final: _prev: {
-      hydenix-wallbash = lib.genAttrs names (
+      wallbash = lib.genAttrs names (
         n: final.callPackage ./${n}/_package.nix { src = inputs."src-${n}"; }
       );
     };
@@ -38,7 +35,7 @@ in
     {
       # Everything in one closure: `nix build`.
       packages.default = pkgs.symlinkJoin {
-        name = "hydenix-wallbash";
+        name = "wallbash";
         paths = map (n: self'.packages.${n}) names;
       };
     };
