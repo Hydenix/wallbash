@@ -6,47 +6,46 @@
 recomposable = true
 
 [inputs.nixpkgs]
-url = "github:NixOS/nixpkgs/3ed67ec0a4d3c7ab4ae1f04f8ee8df07bfa506a2"
+url = "github:NixOS/nixpkgs/nixos-26.11"
 
 [inputs.flake-parts]
-url = "github:hercules-ci/flake-parts/63bf28d1422cb81de4e64a29cb4c7b92ca5d97fc"
-follows = { nixpkgs-lib = "nixpkgs" }
+url = "github:hercules-ci/flake-parts"
 
 [inputs.import-tree]
-url = "github:denful/import-tree/eb1b52eaecc57f7c136d07ae8a93e724dfecac46"
+url = "github:denful/import-tree"
 
 # Upstream source for obsidian: downloaded, never copied into this repo.
 # `tack update src-obsidian` moves it to upstream's newest commit.
 [inputs.src-obsidian]
-url = "github:HyDE-Project/obsidian"
+url = "github:HyDE-Project/obsidian/a607fca21ccede89f6722b626b9109f6c53728dc"
 flake = false
 
 # Upstream source for telegram: downloaded, never copied into this repo.
 # `tack update src-telegram` moves it to upstream's newest commit.
 [inputs.src-telegram]
-url = "github:HyDE-Project/telegram"
+url = "github:HyDE-Project/telegram/4c2f6c20a9fa2d51fae6e46dfff1a836f373bae2"
 flake = false
 
 # spicetify-nix installs Spotify already patched by spicetify, themed by wallbash-spotify.
 # Pinned to an exact revision, so `tack update` leaves it in place.
 [inputs.spicetify-nix]
-url = "github:Gerg-L/spicetify-nix/3f1de6e16cf7dced099c9d011cd1f00e4ce5eb4a"
+url = "github:Gerg-L/spicetify-nix"
 follows = { nixpkgs = "nixpkgs" }
 
 # Upstream source for wallbash-spicetify: downloaded, never copied into this repo.
 # `tack update src-wallbash-spicetify` moves it to upstream's newest commit.
 [inputs.src-spicetify]
-url = "github:HyDE-Project/wallbash-spotify"
+url = "github:HyDE-Project/wallbash-spotify/8e2f92d32e14ecc6fe8becf542a8165862e6f989"
 flake = false
 
 # Upstream source for zed: downloaded, never copied into this repo.
 # `tack update src-zed` moves it to upstream's newest commit.
 [inputs.src-zed]
-url = "github:HyDE-Project/zed"
+url = "github:HyDE-Project/zed/a14c33d506783d9d640e47926a6b56711e1587dd"
 flake = false
 
 # Upstream source for terminal-emulators: downloaded, never copied into this repo.
 # `tack update src-terminal-emulators` moves it to upstream's newest commit.
 [inputs.src-terminal-emulators]
-url = "github:HyDE-Project/terminal-emulators"
+url = "github:HyDE-Project/terminal-emulators/a67cebf3c051fb8f8ff81da2867bad0ffabd091e"
 flake = false
