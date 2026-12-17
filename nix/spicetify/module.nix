@@ -8,7 +8,7 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.spicetify;
+      cfg = config.hydenix.extensions.wallbash.spicetify;
       allowUnfree = pkgs.config.allowUnfree or false;
       spicePkgs = inputs.spicetify-nix.legacyPackages.${pkgs.stdenv.hostPlatform.system};
 
@@ -27,7 +27,7 @@ let
       # Brings in `programs.spicetify.*`; it stays inert until it is enabled below.
       imports = [ inputs.spicetify-nix.homeManagerModules.spicetify ];
 
-      options.hydenix.extensions.spicetify = {
+      options.hydenix.extensions.wallbash.spicetify = {
         enable = lib.mkEnableOption "Spicetify Sleek theme for wallbash";
 
         package = lib.mkOption {

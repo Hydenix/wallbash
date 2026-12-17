@@ -8,11 +8,11 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.terminal-emulators;
+      cfg = config.hydenix.extensions.wallbash.terminal-emulators;
       allowUnfree = pkgs.config.allowUnfree or false;
     in
     {
-      options.hydenix.extensions.terminal-emulators = {
+      options.hydenix.extensions.wallbash.terminal-emulators = {
         enable = lib.mkEnableOption "Wallbash templates for terminal emulators";
         package = lib.mkOption {
           type = lib.types.package;

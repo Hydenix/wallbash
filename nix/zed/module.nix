@@ -8,11 +8,11 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.zed;
+      cfg = config.hydenix.extensions.wallbash.zed;
       allowUnfree = pkgs.config.allowUnfree or false;
     in
     {
-      options.hydenix.extensions.zed = {
+      options.hydenix.extensions.wallbash.zed = {
         enable = lib.mkEnableOption "Zed editor wallbash template";
         package = lib.mkOption {
           type = lib.types.package;
@@ -48,5 +48,5 @@ in
 {
   flake = {
     modules.homeManager.zed = module;
-      };
+  };
 }

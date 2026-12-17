@@ -8,11 +8,11 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.telegram;
+      cfg = config.hydenix.extensions.wallbash.telegram;
       allowUnfree = pkgs.config.allowUnfree or false;
     in
     {
-      options.hydenix.extensions.telegram = {
+      options.hydenix.extensions.wallbash.telegram = {
         enable = lib.mkEnableOption "Telegram wallbash theme generator";
         package = lib.mkOption {
           type = lib.types.package;

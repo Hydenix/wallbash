@@ -8,11 +8,11 @@ let
       ...
     }:
     let
-      cfg = config.hydenix.extensions.obsidian;
+      cfg = config.hydenix.extensions.wallbash.obsidian;
       allowUnfree = pkgs.config.allowUnfree or false;
     in
     {
-      options.hydenix.extensions.obsidian = {
+      options.hydenix.extensions.wallbash.obsidian = {
         enable = lib.mkEnableOption "Obsidian wallbash theme";
         package = lib.mkOption {
           type = lib.types.package;
